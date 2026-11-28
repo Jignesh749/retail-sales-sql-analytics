@@ -1,0 +1,18 @@
+product_category,product_sub_category,revenue,profit,margin_pct,avg_discount_pct
+Furniture,Tables,1896008.0,-99063.0,-5.2,5.0
+Furniture,Bookcases,822652.0,-33582.0,-4.1,4.8
+Office Supplies,"Scissors, Rulers and Trimmers",80996.0,-7799.0,-9.6,4.9
+Office Supplies,Rubber Bands,15007.0,-103.0,-0.7,5.2
+Office Supplies,Storage & Organization,1070183.0,6664.0,0.6,5.1
+Office Supplies,Pens & Art Supplies,167107.0,7565.0,4.5,5.1
+Office Supplies,Labels,38982.0,13677.0,35.1,5.0
+Office Supplies,Paper,446453.0,45263.0,10.1,4.9
+Office Supplies,Envelopes,174086.0,48183.0,27.7,4.9
+Technology,Computer Peripherals,795876.0,94287.0,11.8,4.9
+Office Supplies,Appliances,736992.0,97158.0,13.2,5.1
+Furniture,Office Furnishings,698094.0,100428.0,14.4,4.9
+Furniture,Chairs & Chairmats,1761837.0,149650.0,8.5,5.0
+Technology,Copiers and Fax,1130361.0,167361.0,14.8,5.1
+Office Supplies,Binders and Binder Accessories,1022958.0,307413.0,30.1,5.0
+Technology,Office Machines,2168697.0,307713.0,14.2,5.1
+Technology,Telephones and Communication,1889314.0,316952.0,16.8,4.8
